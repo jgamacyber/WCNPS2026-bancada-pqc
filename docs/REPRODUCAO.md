@@ -1,8 +1,7 @@
 # Reprodução da bancada
 
 Este documento tem duas partes. A **Parte A** monta a bancada do zero, para quem
-quer reproduzir o artigo inteiro. A **Parte B** produz só os números que ainda
-faltam para fechar a submissão, e é a que interessa se a bancada já está de pé.
+quer reproduzir o artigo inteiro.
 
 Plataforma de referência: Rocky Linux 10.2 em modo FIPS, OpenSSL 3.5.5, Intel
 Core i3-4005U de dois núcleos. Qualquer distribuição cujo OpenSSL traga ML-KEM e
