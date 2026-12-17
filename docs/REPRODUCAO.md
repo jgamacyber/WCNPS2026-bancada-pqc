@@ -138,32 +138,6 @@ O script restaura `initcwnd=10` no fim. Se interromper no meio, **restaure na
 mao** com `sudo bash scripts/rede.sh criar`: um `initcwnd` esquecido corrompe em
 silencio qualquer campanha posterior, e foi assim que perdemos uma.
 
-## B.2 O que falta
-
-Duas coisas, nenhuma delas de bancada.
-
-**Traducao para ingles.** O CFP exige. O artigo esta em portugues para revisao
-interna. Termos a cuidar: *voo* e flight, *degrau* e step, *partida lenta* e
-slow start, *janela inicial de congestionamento* e initial congestion window.
-
-**URL ou DOI na secao Disponibilidade.** Procure por `FIXME:URL-DO-REPOSITORIO`
-no `paper/main.tex`. Repositorio privado nao serve, porque revisor nao abre;
-Zenodo da DOI estavel e aceita os dados brutos que nao cabem no GitHub.
-
-## B.3 Se quiser ir alem
-
-O artigo lista tres direcoes na conclusao, e duas sao baratas nesta bancada.
-
-**Variar a MTU.** O criterio preve que o degrau desapareca com *jumbo frames*,
-porque a janela inicial passa a comportar os voos. Basta mudar a MTU dos dois
-lados em `scripts/rede.sh` e repetir a varredura.
-
-**Cadeia de um nivel.** Emitir sem o certificado intermediario derruba o voo por
-outro caminho, e deve produzir a mesma queda de latencia. Duas intervencoes
-independentes sobre o mesmo mecanismo e evidencia bem mais forte que uma.
-
----
-
 # Problemas conhecidos
 
 **`OPENSSL_CONF` apontando para arquivo inexistente.** Sobrevive no `~/.bashrc`.
