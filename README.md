@@ -125,6 +125,5 @@ depende de `initcwnd`, não da disciplina.
 
 ## Licença
 
-Código sob MIT (`LICENSE`). O texto em `paper/` é dos autores e segue a política
-de direitos da IEEE após aceitação.
+Código sob MIT (`LICENSE`).
 
